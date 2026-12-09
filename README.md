@@ -1,7 +1,8 @@
 # Best Cars Dealership
 
-**Repository name:** `xrwvm-fullstack_developer_capstone`
-**Project name:** Best Cars Dealership – Full Stack Django + React Application
+**Repository Name:** `xrwvm-fullstack_developer_capstone`
+
+**Project Name:** `fullstack_developer_capstone`
 
 ## Overview
 
